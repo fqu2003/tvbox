@@ -2,13 +2,34 @@
  
    "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/jpg/logo.png",
     "sites": [
-{
+   {
+      "key": "红豆",
+      "name": "❤️红果短剧•合并集数",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/fqu2004/tvbox18/raw/master/py/红果合并集数.py"
+    }, 
+
+		
+    {
       "key": "红果修",
       "name": "💥红果｜合并版py",
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/红果-合并集数.py"
     },
-		
+	  {
+      "key": "短剧1",
+      "name": "❤️28 • 短剧",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/fqu2004/tvbox18/raw/master/py/28短剧.py"
+    }, 
+   {
+      "key": "短剧2",
+      "name": "❤️红果 • 短剧",
+      "type": 3,
+      "api": "https://raw.giteeusercontent.com/fqu2004/tvbox18/raw/master/py/红果短剧.py"
+    }, 
+
+	
   {
             "key": "聚合短剧",
             "name": "🔥老张|聚合｜短剧",
