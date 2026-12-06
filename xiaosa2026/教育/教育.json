@@ -179,6 +179,14 @@
                 "ratio": 1.618
             }
         },
+      
+{
+      "key": "智慧教育",
+      "name": "智慧教育",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa2026/py/智慧教育.py"
+    },
+
         {
             "key": "少儿教育",
             "name": "少儿教育 • 哔哩",
@@ -197,15 +205,32 @@
             }
         },
         {
-            "key": "小学课堂",
-            "name": "小学课堂 • 哔哩",
+            "key": "少儿教育",
+            "name": "少儿 • 教育",
             "type": 3,
             "api": "csp_Bili",
             "searchable": 0,
             "quickSearch": 0,
-            "filterable": 1,
+            "changeable": 0,
             "ext": {
-                "json": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa2026/教育/json/小学课堂.json",
+                "json": "https://pizazz.us.ci/education/json/SEJY.json",
+                "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+            },
+            "style": {
+                "type": "rect",
+                "ratio": 1.618
+            }
+        },
+        {
+            "key": "小学课堂",
+            "name": "小学 • 课堂",
+            "type": 3,
+            "api": "csp_Bili",
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0,
+            "ext": {
+                "json": "https://pizazz.us.ci/education/json/XXKT.json",
                 "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
             },
             "style": {
@@ -215,14 +240,14 @@
         },
         {
             "key": "初中课堂",
-            "name": "初中课堂 • 哔哩",
+            "name": "初中 • 课堂",
             "type": 3,
             "api": "csp_Bili",
             "searchable": 0,
             "quickSearch": 0,
-            "filterable": 1,
+            "changeable": 0,
             "ext": {
-                "json": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa2026/教育/json/初中课堂.json",
+                "json": "https://pizazz.us.ci/education/json/CZKT.json",
                 "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
             },
             "style": {
@@ -232,14 +257,14 @@
         },
         {
             "key": "高中课堂",
-            "name": "高中课堂 • 哔哩",
+            "name": "高中 • 课堂",
             "type": 3,
             "api": "csp_Bili",
             "searchable": 0,
             "quickSearch": 0,
-            "filterable": 1,
+            "changeable": 0,
             "ext": {
-                "json": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa2026/教育/json/高中课堂.json",
+                "json": "https://pizazz.us.ci/education/json/GZKT.json",
                 "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
             },
             "style": {
