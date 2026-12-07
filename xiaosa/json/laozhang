@@ -1004,20 +1004,6 @@
     },
     
 
-   {
-            "key": "TingBookJinXia",
-            "name": "🎧┆堇夏┆有声",
-            "type": 3,
-            "api": "csp_TingBookJinXia",
-            "jar": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
-            "searchable": 1,
-            "filterable": 1,
-            "indexs": 0,
-            "ext": "https://m.ting15.com",
-            "style": {
-                "type": "list"
-            }
-
 
 
 {
