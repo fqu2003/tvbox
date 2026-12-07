@@ -1016,78 +1016,7 @@
             "filterable": 1,
             "changeable": 1
         },
-        {
-            "key": "ChuXin",
-            "name": "🎼┆初心┆音乐",
-            "jar": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
-            "type": 3,
-            "api": "csp_ChuXin",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-        },
-        {
-            "key": "aiting",
-            "name": "🎼┆爱听┆音乐",
-            "type": 3,
-            "api": "csp_AiTingMusic",
-            "jar": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-        },
-        {
-            "key": "Music24bit",
-            "name": "🎼┆无损┆音乐",
-            "type": 3,
-            "api": "csp_Music24bit",
-            "jar": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": {
-                "categories": [
-                    "周杰伦",
-                    "林俊杰",
-                    "陈奕迅",
-                    "邓紫棋",
-                    "薛之谦"
-                ]
-            }
-        },
-
-        {
-            "key": "酷狗",
-            "name": "🎼┆酷狗┆音乐",
-            "type": 3,
-            "api": "csp_Kugou",
-              "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
-            "playerType": 2,
-            "ext": {
-                "classes": [
-                    {
-                        "type_name": "酷狗",
-                        "type_id": "kugou"
-                    }
-                ]
-            }
-        },
-        {
-            "key": "MTV",
-            "name": "🎼┆明星┆MV",
-            "type": 3,
-            "api": "csp_Bili",
-              "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
-            "playerType": 2,
-            "ext": {
-                "json": "https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull",
-                "cookie": ""
-            },
-            "style": {
-                "type": "rect",
-                "ratio": 1.333
-            }
-        },
-
+              
          {
             "key": "csp_Bili",
             "name": "🅱┃️哔哩┃合集",
