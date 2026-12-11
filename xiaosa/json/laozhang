@@ -117,17 +117,24 @@
 "quickSearch":0,
 "filterable":1
 },
-
-    {
-      "key": "LG_gulu",
-      "name": "阿兴┆咕噜4K┆影视",
-      "type": 3,
-      "api": "csp_Gulu",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+{
+"key": "咕噜咕噜_修复版",
+"name": "阿兴┆咕噜4k┆影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/咕噜咕噜_修复版.py"
+},
+ {
+"key": "橘汁",
+"name": "阿兴┆橘汁4k┆影视",
+"type": 3,
+"api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
+},
+{
+"key": "橘汁",
+"name": "阿兴┆橘汁4k┆影视",
+"type": 3,
+"api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
+},
     {
       "key": "LG_hetun",
       "name": "阿兴┆河豚4K┆影视",
@@ -269,7 +276,21 @@
       "jar": "http://103.39.64.85:666/yl/lib/柠檬.jar",
       "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
     },
-{
+ {
+"key": "两个BT影视",
+"name": "阿兴┆两个2k┆影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/两个BT影视.py"
+},
+
+ {
+"key": "多多影视",
+"name": "阿兴┆多多2k┆影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/多多影视.py"
+},
+
+     {
             "name": "洛雪",
             "key": "阿兴┆洛雪2k┆影视",
             "type": 3,
@@ -983,7 +1004,12 @@
       "quickSearch": 1,
       "filterable": 1
     },
-
+ {
+"key": "采集影视",
+"name": "采集聚合┃影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/采集聚合.py"
+},
     {
       "key": "LG_haitian",
       "name": "老张┃海天影视",
@@ -1174,8 +1200,25 @@
                 "ratio": 1.333
             }
         },
-    
+        {
+       "key": "QQ音乐影视",
+       "name": "QQ┃音乐",
+       "type": 3,
+        "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/QQ音乐.py"
+        },
+       {
+       "key": "酷我影视",
+       "name": "酷我┃音乐",
+       "type": 3,
+        "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/酷我音乐.py"
+        },
 
+         {
+       "key": "9580网",
+       "name": "9580网┃体育",
+       "type": 3,
+        "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/9580体育网.py"
+        },
         {
             "key": "看球",
             "name": "⚾┃看球┃直播",
