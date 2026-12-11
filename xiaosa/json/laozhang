@@ -124,19 +124,19 @@
 "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/咕噜咕噜_修复版.py"
 },
  {
-"key": "橘汁",
+"key": "橘汁2",
 "name": "阿兴┆橘汁4k┆影视",
 "type": 3,
 "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
 },
 {
-"key": "橘汁",
+"key": "橘汁1",
 "name": "阿兴┆橘汁4k┆影视",
 "type": 3,
 "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
 },
     {
-      "key": "LG_hetun",
+      "key": "LG_hetun1",
       "name": "阿兴┆河豚4K┆影视",
       "type": 3,
       "api": "csp_Hetun",
@@ -147,7 +147,7 @@
     },
     {
       "key": "LG_fourkmp",
-      "name": "阿兴┆4KMP┆影视",
+      "name": "阿兴┆4KMP1┆影视",
       "type": 3,
       "api": "csp_FourKMP",
     "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -157,7 +157,7 @@
       "filterable": 1
     },
      {
-            "key": "橘汁",
+            "key": "橘汁33",
             "name": "阿兴┆橘汁4k┆影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
@@ -175,7 +175,7 @@
     },
 
         {
-            "key": "小鹿",
+            "key": "小鹿22",
             "name": "阿兴┆小鹿4k┆影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py"
@@ -193,7 +193,7 @@
     },
 
  {
-            "key": "半日99",
+            "key": "半日199",
             "name": "阿兴┆半日2k┆影视",
             "type": 3,
             "api": "csp_App99",
@@ -209,7 +209,7 @@
         },
     
    {
-      "key": "LG_juzhi",
+      "key": "LG_juzhi2",
       "name": "阿兴┆橘汁1┆影视",
       "type": 3,
       "api": "csp_JuZhi",
@@ -262,13 +262,13 @@
     },
 
         {
-            "name": "大师兄",
+            "name": "大师兄143",
             "key": "阿兴┆师兄2k┆影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"
         },
 {
-      "key": "柠檬",
+      "key": "柠檬2",
       "name": "阿兴┆柠檬2k┆影视",
       "type": 3,
       "api": "csp_Nmvod",
@@ -277,21 +277,21 @@
       "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
     },
  {
-"key": "两个BT影视",
+"key": "两个BT影视1",
 "name": "阿兴┆两个2k┆影视",
 "type": 3,
 "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/两个BT影视.py"
 },
 
  {
-"key": "多多影视",
+"key": "多多影视1",
 "name": "阿兴┆多多2k┆影视",
 "type": 3,
 "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/多多影视.py"
 },
 
      {
-            "name": "洛雪",
+            "name": "洛雪11",
             "key": "阿兴┆洛雪2k┆影视",
             "type": 3,
             "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py"
