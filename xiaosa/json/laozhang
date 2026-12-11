@@ -104,13 +104,13 @@
     },
 {
             "key": "红果",
-            "name": "红果短剧",
+            "name": "🍅┆红红┆短剧",
             "type": 3,
             "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/红果-合并集数带弹幕版-修复.py"
         },
     {
       "key": "LG_fourkmp",
-      "name": "阿兴┃4KMP",
+      "name": "阿兴┆4KMP┆影视",
       "type": 3,
       "api": "csp_FourKMP",
     "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -121,7 +121,7 @@
     },
     {
       "key": "LG_sikv4k",
-      "name": "阿兴┃4K影视",
+      "name": "阿兴┆北天4K┆影视",
       "type": 3,
       "api": "csp_SiKv4K",
      "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -132,7 +132,7 @@
     },
  {
             "key": "橘汁",
-            "name": "橘汁4k",
+            "name": "阿兴┆橘汁4k┆影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
         },
@@ -140,13 +140,13 @@
 
 {
             "key": "小鹿",
-            "name": "小鹿4k",
+            "name": "阿兴┆小鹿4k┆影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py"
         },
  {
             "key": "半日99",
-            "name": "半日2k",
+            "name": "阿兴┆半日2k┆影视",
             "type": 3,
             "api": "csp_App99",
             "jar":"http://103.39.64.85:666/yl/lib/xxss.jar",
@@ -161,7 +161,7 @@
         },
      {
       "key": "LG_mino",
-      "name": "阿兴┃MiNO秒播4K",
+      "name": "阿兴┆MiNO4K┆影视",
       "type": 3,
       "api": "csp_MiNO",
       "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -172,7 +172,7 @@
     },
    {
       "key": "LG_juzhi",
-      "name": "阿兴┃橘汁影视",
+      "name": "阿兴┆橘汁1┆影视",
       "type": 3,
       "api": "csp_JuZhi",
        "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
