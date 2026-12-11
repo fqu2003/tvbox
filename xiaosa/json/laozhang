@@ -104,7 +104,7 @@
     },
     {
       "key": "红果",
-      "name": "🍅┆红红┆短剧",
+      "name": "🍅阿兴┆红红┆短剧",
        "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/红果-合并集数带弹幕版-修复.py"
    },
@@ -262,8 +262,8 @@
     },
 
         {
-            "name": "大师兄143",
-            "key": "阿兴┆师兄2k┆影视",
+            "name": "阿兴┆师兄2k┆影视",
+            "key": "师兄2k影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"
         },
@@ -291,8 +291,8 @@
 },
 
      {
-            "name": "洛雪11",
-            "key": "阿兴┆洛雪2k┆影视",
+            "name": "阿兴┆洛雪2k┆影视",
+            "key": "洛雪2k┆影视",
             "type": 3,
             "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py"
         },
@@ -409,16 +409,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "LG_yingtan",
-      "name": "老张┃影探4K",
-      "type": 3,
-      "api": "csp_Yingtan",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+    
     {
       "key": "LG_bili4k",
       "name": "老张┃哔哩4K",
@@ -781,16 +772,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "LG_damahou",
-      "name": "老张┃大马猴影视",
-      "type": 3,
-      "api": "csp_DaMaHou",
-      "group": "影视推荐",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+ 
     {
       "key": "LG_zhizhi",
       "name": "老张┃枝枝影视",
