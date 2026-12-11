@@ -102,12 +102,42 @@
       "quickSearch": 0,
       "filterable": 0
     },
-{
-            "key": "红果",
-            "name": "🍅┆红红┆短剧",
-            "type": 3,
-            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/红果-合并集数带弹幕版-修复.py"
-        },
+    {
+      "key": "红果",
+      "name": "🍅┆红红┆短剧",
+       "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/红果-合并集数带弹幕版-修复.py"
+   },
+   {
+"key":"聚合短剧",
+"name":"阿兴┆聚合┆短剧",
+"type":3,
+"api":"http://103.39.64.85:666/yl/lib/apiv695apiv981jhdj.js",
+"searchable":1,
+"quickSearch":0,
+"filterable":1
+},
+
+    {
+      "key": "LG_gulu",
+      "name": "阿兴┆咕噜4K┆影视",
+      "type": 3,
+      "api": "csp_Gulu",
+      "group": "4K专区",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "LG_hetun",
+      "name": "阿兴┆河豚4K┆影视",
+      "type": 3,
+      "api": "csp_Hetun",
+      "group": "4K专区",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
     {
       "key": "LG_fourkmp",
       "name": "阿兴┆4KMP┆影视",
@@ -119,6 +149,30 @@
       "quickSearch": 1,
       "filterable": 1
     },
+     {
+            "key": "橘汁",
+            "name": "阿兴┆橘汁4k┆影视",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
+        },
+      {
+      "key": "LG_mino",
+      "name": "阿兴┆MiNO4K┆影视",
+      "type": 3,
+      "api": "csp_MiNO",
+      "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
+      "group": "4K专区",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+        {
+            "key": "小鹿",
+            "name": "阿兴┆小鹿4k┆影视",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py"
+        },
     {
       "key": "LG_sikv4k",
       "name": "阿兴┆北天4K┆影视",
@@ -130,20 +184,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
- {
-            "key": "橘汁",
-            "name": "阿兴┆橘汁4k┆影视",
-            "type": 3,
-            "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
-        },
-{"key":"剧下饭","name":"下饭4K","type":3,"api":"./lib/apiv89apiv211jxf.py"},
 
-{
-            "key": "小鹿",
-            "name": "阿兴┆小鹿4k┆影视",
-            "type": 3,
-            "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py"
-        },
  {
             "key": "半日99",
             "name": "阿兴┆半日2k┆影视",
@@ -159,17 +200,7 @@
                 "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
             }
         },
-     {
-      "key": "LG_mino",
-      "name": "阿兴┆MiNO4K┆影视",
-      "type": 3,
-      "api": "csp_MiNO",
-      "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+    
    {
       "key": "LG_juzhi",
       "name": "阿兴┆橘汁1┆影视",
@@ -183,7 +214,7 @@
     },
 {
       "key": "LG_hellosht",
-      "name": "阿兴┃K1影院",
+      "name": "阿兴┆K1影院┆影视",
       "type": 3,
       "api": "csp_Hellosht",
      "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -194,14 +225,14 @@
     },
      {
       "key": "腾腾",
-      "name": "🐧腾腾┃[解析]",
+      "name": "阿兴┆腾腾┆影视",
       "type": 3,
       "api": "https://gitee.com/xiayede/drpy/raw/master/drpy2.min.js",
       "ext": "https://raw.giteeusercontent.com/fqu2004/tvbox18/raw/master/py/腾腾.js"
     },
 {
       "key": "LG_bubu",
-      "name": "阿兴┃布布",
+      "name": "阿兴┆布布2k┆影视",
       "type": 3,
       "api": "csp_BuBu",
        "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -213,7 +244,7 @@
    
     {
       "key": "LG_daishu",
-      "name": "阿兴┃袋鼠影视",
+      "name": "阿兴┆袋鼠┆影视",
       "type": 3,
       "api": "csp_DaiShu",
       "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
@@ -225,13 +256,13 @@
 
         {
             "name": "大师兄",
-            "key": "师兄2k",
+            "key": "阿兴┆师兄2k┆影视",
             "type": 3,
             "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"
         },
 {
       "key": "柠檬",
-      "name": "柠檬2k",
+      "name": "阿兴┆柠檬2k┆影视",
       "type": 3,
       "api": "csp_Nmvod",
       "playerType": 2,
@@ -240,28 +271,12 @@
     },
 {
             "name": "洛雪",
-            "key": "洛雪2k",
+            "key": "阿兴┆洛雪2k┆影视",
             "type": 3,
             "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py"
         },
 
-{
-"key":"聚合短剧",
-"name":"聚合短剧",
-"type":3,
-"api":"http://103.39.64.85:666/yl/lib/apiv695apiv981jhdj.js",
-"searchable":1,
-"quickSearch":0,
-"filterable":1
-},
 
-{
-"key":"红果短剧",
-"name":"红果短剧",
-"type":3,
-"api":"http://103.39.64.85:666/yl/lib/apiv715apiv1001hgdj.py",
-"genre":"shortdrama"
-},
        {
             "key": "韩圈",
             "name": "⭕┃韩圈 ┃APP",
@@ -279,16 +294,7 @@
             "quickSearch": 1,
             "filterable": 0
         },
-        {
-            "key": "咕噜",
-            "name": "🕊┃︎咕噜┃APP",
-             "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
-            "type": 3,
-            "api": "csp_Gulu",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
+       
  {
             "key": "厂长",
             "name": "🏭┃厂长┃影视",
@@ -341,36 +347,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "LG_fengye4k",
-      "name": "老张┃枫叶4K",
-      "type": 3,
-      "api": "csp_Fengqi4K",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "LG_gulu",
-      "name": "老张┃咕噜4K",
-      "type": 3,
-      "api": "csp_Gulu",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "LG_hetun",
-      "name": "老张┃河豚4K",
-      "type": 3,
-      "api": "csp_Hetun",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+   
     {
       "key": "LG_mofang4k",
       "name": "老张┃魔方4K",
