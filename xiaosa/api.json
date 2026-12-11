@@ -1,5 +1,5 @@
 {
-    "spider": "./spider.jar",
+    "spider": "./jar/spider.jar",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "http://127.0.0.1:9978/file/TVBox/logo.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -1125,7 +1125,7 @@
             "key": "世界听书",
             "name": "世界 • 听书",
             "type": 3,
-            "api": "./py/世界听书.py",
+            "api": "./json/世界听书.py",
             "style": {
                 "type": "list"
             }
@@ -1200,7 +1200,7 @@
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
-            "api": "./py/爱听音乐.py"
+            "api": "./json/爱听音乐.py"
         },
         {
             "key": "哔哩哔哩音乐",
