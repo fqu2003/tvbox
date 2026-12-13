@@ -92,16 +92,17 @@
     
   ],
   "sites": [
-    {
-      "key": "LG_douban_search",
-      "name": "💥豆瓣 • 首页Q群375711790",
+      {
+      "key": "cy_douban_search",
+      "name": "💥老张┃豆瓣搜索",
       "type": 3,
       "api": "csp_DoubanSearch",
-      "group": "预告片",
+      "group": "预告",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
+    
     {
       "key": "红果",
       "name": "🍅阿兴┆红红┆短剧",
