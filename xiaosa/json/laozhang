@@ -130,22 +130,8 @@
 "type": 3,
 "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
 },
-{
-"key": "橘汁1",
-"name": "阿兴┆橘汁4k┆影视",
-"type": 3,
-"api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
-},
-    {
-      "key": "LG_hetun1",
-      "name": "阿兴┆河豚4K┆影视",
-      "type": 3,
-      "api": "csp_Hetun",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+
+    
     {
       "key": "LG_fourkmp",
       "name": "阿兴┆4KMP1┆影视",
@@ -163,17 +149,7 @@
             "type": 3,
             "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
         },
-      {
-      "key": "LG_mino",
-      "name": "阿兴┆MiNO4K┆影视",
-      "type": 3,
-      "api": "csp_MiNO",
-      "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
-      "group": "4K专区",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+      
 
         {
             "key": "小鹿22",
@@ -209,28 +185,7 @@
             }
         },
     
-   {
-      "key": "LG_juzhi2",
-      "name": "阿兴┆橘汁1┆影视",
-      "type": 3,
-      "api": "csp_JuZhi",
-       "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
-      "group": "综合影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-{
-      "key": "LG_hellosht",
-      "name": "阿兴┆K1影院┆影视",
-      "type": 3,
-      "api": "csp_Hellosht",
-     "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
-      "group": "综合影视",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+   
      {
       "key": "腾腾",
       "name": "阿兴┆腾腾┆影视",
@@ -243,8 +198,7 @@
       "name": "阿兴┆布布2k┆影视",
       "type": 3,
       "api": "csp_BuBu",
-       "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
-      "group": "综合影视",
+       "group": "综合影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -255,8 +209,7 @@
       "name": "阿兴┆袋鼠┆影视",
       "type": 3,
       "api": "csp_DaiShu",
-      "jar": "http://lg.cmvip.cn/output/spider.jar;md5;576b1ae4dee48c217763818f3e380c25",
-      "group": "综合影视",
+         "group": "综合影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -302,20 +255,11 @@
        {
             "key": "韩圈",
             "name": "⭕┃韩圈 ┃APP",
-             "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
-            "type": 3,
+             "type": 3,
             "api": "csp_Hxq"
         },
         {
-            "key": "一起",
-            "name": "👀┃一起┃APP",
-            "type": 3,
-            "api": "csp_AppYQK",
-             "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0
-        },
+        
        
  {
             "key": "厂长",
