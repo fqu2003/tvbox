@@ -1,6 +1,6 @@
 {
    "warningText": "本源免费交流学习，请勿上当受骗",
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider_lg.jar;md5;50e61fd10a2d20bd47c48998a3121372",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider_lg.jar;md5;3c461225acc9ee6b68b5703a97550a43",
   "logo": "https://raw.giteeusercontent.com/fqu2004/tvbox/raw/master/jpg/logo2.png",
   "lives": [
  
@@ -243,12 +243,97 @@
 "type": 3,
 "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/多多影视.py"
 },
+ {
+            "key": "布布",
+            "name": "阿兴┆布布┆APP",
+            "type": 3,
+            "api": "csp_YunDuo",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "host": "https://323433ssdfd.top",
+                "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+                "aid": "com.web.player",
+                "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+                "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+                "sign": "ddtvf65f3a83d6d9ad6f"
+            }
+        },
+        {
+            "key": "马猴影视",
+            "name": "阿兴┆马猴┆APP",
+            "type": 3,
+            "api": "csp_App3Q",
+            "ext": {
+                "host": "https://skykb.com",
+                "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
+                "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
+                "deviceBrand": "vivo",
+                "deviceModel": "V2309A",
+                "pkg": "com.damahou.tv",
+                "sk": "SK-woniu-thanks",
+                "ver": "1"
+            }
+        },
 
      {
             "name": "阿兴┆洛雪2k┆影视",
-            "key": "洛雪2k┆影视",
+            "key": "阿兴┆洛雪2k┆影视",
             "type": 3,
             "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py"
+        },
+{
+            "key": "师兄",
+            "name": "阿兴┆师兄┆APP",
+            "type": 3,
+            "api": "csp_AppV7",
+            "ext": {
+                "host": "http://app2.dsx.ac/ndsx.php",
+                "version": "4.0.6",
+                "version_number": "4006",
+                "pk_id": "com.qdsj.zxt.hzjc",
+                "build_time": "1790053427039",
+                "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
+                "apk_length": "59954699",
+                "platform": "",
+                "platform_version": "TP1A.220624.014",
+                "user_agent": "Dart/3.11 (dart:io)"
+            }
+        },
+        {
+            "key": "剧圈99",
+            "name": "阿兴┆剧圈┆ APP",
+            "type": 3,
+            "api": "csp_App99",
+            "ext": {
+                "host": "http://124.221.3.182:19987/app/bn",
+                "versionName": "1.2.0",
+                "name": "剧圈圈",
+                "package": "com.qingtangxiaozhuan.xyz",
+                "buildNumber": "2002",
+                "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
+            }
+        },
+  {
+            "key": "天堂",
+            "name": "阿兴┆天堂 ┆ APP",
+            "type": 3,
+            "api": "csp_AppDrama",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "appName": "电影天堂",
+                "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+                "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+                "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+                "pkg": "com.dytiantang.one",
+                "host": "",
+                "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+                "version": "3.0.0.7",
+                "decrypt": "1"
+            }
         },
 
 
@@ -258,7 +343,7 @@
              "type": 3,
             "api": "csp_Hxq"
         },
-        {
+        
         
        
  {
