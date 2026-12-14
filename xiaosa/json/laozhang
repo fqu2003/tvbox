@@ -214,7 +214,12 @@
       "quickSearch": 1,
       "filterable": 1
     },
-
+  {
+            "name": "阿兴┆洛雪2k┆影视",
+            "key": "阿兴┆洛雪2k┆影视",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py"
+        },
         {
             "name": "阿兴┆师兄2k┆影视",
             "key": "师兄2k影视",
@@ -248,6 +253,7 @@
             "name": "阿兴┆布布┆APP",
             "type": 3,
             "api": "csp_YunDuo",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -265,6 +271,7 @@
             "name": "阿兴┆马猴┆APP",
             "type": 3,
             "api": "csp_App3Q",
+           "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
             "ext": {
                 "host": "https://skykb.com",
                 "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
@@ -277,17 +284,13 @@
             }
         },
 
-     {
-            "name": "阿兴┆洛雪2k┆影视",
-            "key": "阿兴┆洛雪2k┆影视",
-            "type": 3,
-            "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py"
-        },
+   
 {
             "key": "师兄",
             "name": "阿兴┆师兄┆APP",
             "type": 3,
             "api": "csp_AppV7",
+             "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
             "ext": {
                 "host": "http://app2.dsx.ac/ndsx.php",
                 "version": "4.0.6",
@@ -306,6 +309,7 @@
             "name": "阿兴┆剧圈┆ APP",
             "type": 3,
             "api": "csp_App99",
+            "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
             "ext": {
                 "host": "http://124.221.3.182:19987/app/bn",
                 "versionName": "1.2.0",
@@ -320,6 +324,7 @@
             "name": "阿兴┆天堂 ┆ APP",
             "type": 3,
             "api": "csp_AppDrama",
+           "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -336,19 +341,53 @@
             }
         },
 
-
-       {
-            "key": "韩圈",
-            "name": "⭕┃韩圈 ┃APP",
-             "type": 3,
-            "api": "csp_Hxq"
+  {
+            "key": "华谊",
+            "name": "华谊 • APP",
+            "type": 3,
+            "api": "csp_AppDrama",
+           "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "appName": "华谊",
+                "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+                "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+                "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+                "pkg": "com.lxf.sncgtzxyx",
+                "host": "",
+                "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+                "version": "6.0.0.1",
+                "decrypt": "0"
+            }
         },
-        
-        
+        {
+            "key": "苹果",
+            "name": "苹果 • APP",
+            "type": 3,
+            "api": "csp_AppDrama",
+         "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/xiaosa/jar/spider.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "appName": "小苹果",
+                "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+                "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+                "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+                "pkg": "com.juechufsh.android.xpg1",
+                "host": "",
+                "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+                "version": "1.0.0.3",
+                "decrypt": "1"
+            }
+        },
+
        
  {
             "key": "厂长",
-            "name": "🏭┃厂长┃影视",
+            "name": "老张┃厂长",
             "type": 3,
             "playerType": "2",
             "api": "csp_Czsapp",
