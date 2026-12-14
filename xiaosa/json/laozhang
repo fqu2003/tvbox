@@ -150,7 +150,12 @@
             "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"
         },
       
-
+        {
+"key": "大师兄",
+"name": "阿兴┆师兄4k┆影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/大师兄.py"
+},
         {
             "key": "小鹿22",
             "name": "阿兴┆小鹿4k┆影视",
@@ -203,7 +208,20 @@
       "quickSearch": 1,
       "filterable": 1
     },
-   
+   {
+"key": "果果影视",
+"name": "阿兴┆果果2k┆影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/果果影视.py"
+},
+
+{
+"key": "大马猴影视",
+"name": "阿兴┆大马猴2k┆影视",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/大马猴修复.py"
+},
+
     {
       "key": "LG_daishu",
       "name": "阿兴┆袋鼠┆影视",
@@ -1153,6 +1171,13 @@
       "quickSearch": 1,
       "filterable": 1
     },
+{
+"key": "动漫共和国",
+"name": "阿兴┃动漫共和国",
+"type": 3,
+"api": "https://gh-proxy.org/https://raw.githubusercontent.com/fqu2003/tvbox/refs/heads/main/py/动漫共和国.py"
+},
+
     {
       "key": "LG_dmghg",
       "name": "老张┃共和动漫",
